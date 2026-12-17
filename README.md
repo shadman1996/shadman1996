@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Shadman Ahsan 👋
 
-<!--
-**shadman1996/shadman1996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity & Tier-3 Systems Engineer** | **M.S. Cybersecurity (4.00 GPA)** | **Marshall, MN**
 
-Here are some ideas to get you started:
+I design and secure enterprise infrastructure, Identity & Access Management (IAM) controls, and automated security tooling — bridging Tier-3 systems engineering with full-stack software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔐 Focus & Verified Impact
+- **Tier-3 Systems & IAM:** Handle Tier-3 escalations across Windows Server, Linux, and macOS at Southwest Minnesota State University's Technology Resource Center — governing IAM, MFA enforcement, Active Directory, GPO, RBAC provisioning, and ITSM QA audits.
+- **Enterprise Operations at Scale:** Administered Active Directory, Microsoft 365, Google Workspace, and Salesforce CRM (RBAC) across 700–1,000+ users, cutting recurring helpdesk tickets by **25%** and manual reporting turnaround by **30%**.
+- **Data Reliability & Network Security:** Sustained **99.9% uptime** on production Microsoft SQL Server and cloud MIS platforms, built automated Python/SQL ETL & migration pipelines with **100% audit compliance & data integrity**, and secured multi-office LAN/WAN, VPN, VLAN, and DNS/DHCP infrastructure.
+- **Security Engineering & Full-Stack Apps:** Built a full-stack vulnerability management SaaS (**SQLi/XSS/RCE/SSRF**), an AI Red-Team Human-in-the-Loop interceptor mapped to **MITRE ATLAS & STRIDE (100% attack block rate)**, and an **Ed25519 Zero-Trust** command-attribution gateway.
+
+## 🚀 Featured Projects
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| [**openclaw-sentinel**](https://github.com/shadman1996/openclaw-sentinel) | Aegis Vulnerability Management SaaS (SQLi, XSS, RCE, SSRF + 1-click AI patches) | Python, FastAPI, Next.js, TypeScript |
+| [**openclaw-lineage**](https://github.com/shadman1996/openclaw-lineage) | Zero-Trust Ed25519 cryptographic intent-attribution gateway for AI agents | Python, Ed25519 Cryptography |
+| [**Project-4**](https://github.com/shadman1996/Project-4) | 7-agent AI Red-Team & Human-in-the-Loop security interceptor (MITRE ATLAS / STRIDE) | Python, Gemini API, Chainlit, Pydantic |
+| [**Nexera-Dev**](https://github.com/shadman1996/Nexera-Dev) | Local-first autonomous developer platform & multi-agent OS automation workspace | TypeScript, FastAPI, LangGraph |
+| [**Web-Scraper**](https://github.com/shadman1996/Web-Scraper) | SMSU Knowledge Base Playwright crawler & DOCX converter with captions | Python, Playwright, python-docx |
+| [**portfolio-website**](https://github.com/shadman1996/portfolio-website) | Live personal cybersecurity & engineering portfolio | HTML, CSS, JavaScript, GitHub Pages |
+
+## 🛠️ Core Stack
+- **Security & IAM:** IAM & RBAC • MFA • Active Directory & GPO • Zero-Trust • Ed25519 • MITRE ATLAS & STRIDE • Digital Forensics • JWT & OTP
+- **Systems & Networking:** Tier-3 Systems Admin • Windows Server • Linux • macOS • TCP/IP • LAN/WAN • VPN • VLANs • DNS/DHCP • M365 Admin • Google Workspace Admin
+- **Engineering & Data:** Python • SQL • TypeScript • JavaScript • PHP • FastAPI • Next.js • Vue 3 / Nuxt 3 • Laravel • PostgreSQL • MS SQL Server • Power BI • Salesforce CRM • Selenium & Appium QA
+
+🌐 **[Portfolio](https://shadman1996.github.io/portfolio-website)** • 💼 **[LinkedIn](https://linkedin.com/in/shadman-ahsan)**
