@@ -16,6 +16,9 @@ I design and secure enterprise infrastructure, Identity & Access Management (IAM
 | [**openclaw-sentinel**](https://github.com/shadman1996/openclaw-sentinel) | Aegis Vulnerability Management SaaS (SQLi, XSS, RCE, SSRF + 1-click AI patches) | Python, FastAPI, Next.js, TypeScript |
 | [**openclaw-lineage**](https://github.com/shadman1996/openclaw-lineage) | Zero-Trust Ed25519 cryptographic intent-attribution gateway for AI agents | Python, Ed25519 Cryptography |
 | [**Project-4**](https://github.com/shadman1996/Project-4) | 7-agent AI Red-Team & Human-in-the-Loop security interceptor (MITRE ATLAS / STRIDE) | Python, Gemini API, Chainlit, Pydantic |
+| [**iam-rbac-auditor**](https://github.com/shadman1996/iam-rbac-auditor) | Defensive IAM, Active Directory & RBAC least-privilege posture auditor mapped to NIST 800-53 | Python, IAM, NIST 800-53, RBAC |
+| [**auth-log-triage**](https://github.com/shadman1996/auth-log-triage) | SQLite-backed SOC auth telemetry triage detecting brute force, sprays, MFA fatigue & impossible travel | Python, SQLite, MITRE ATT&CK |
+| [**sec-headers-inspector**](https://github.com/shadman1996/sec-headers-inspector) | Passive OWASP HTTP security header, CSP & cookie hardening auditor with A+–F grading and CI gates | Python, OWASP, AppSec, CSP |
 | [**Nexera-Dev**](https://github.com/shadman1996/Nexera-Dev) | Local-first autonomous developer platform & multi-agent OS automation workspace | TypeScript, FastAPI, LangGraph |
 | [**gsbp**](https://github.com/shadman1996/gsbp) | Global Social Business Partners static web platform hosted on GitHub Pages | HTML, CSS, JavaScript, GitHub Pages |
 | [**portfolio-website**](https://github.com/shadman1996/portfolio-website) | Live personal cybersecurity & engineering portfolio | HTML, CSS, JavaScript, GitHub Pages |
