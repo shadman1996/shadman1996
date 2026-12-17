@@ -1,6 +1,6 @@
 # Hi, I'm Shadman Ahsan 👋
 
-**Cybersecurity & Tier-3 Systems Engineer** | **M.S. Cybersecurity (4.00 GPA)** | **Marshall, MN**
+**Cybersecurity & Tier-3 Systems Engineer** | **M.S. Cybersecurity** | **Marshall, MN**
 
 I design and secure enterprise infrastructure, Identity & Access Management (IAM) controls, and automated security tooling — bridging Tier-3 systems engineering with full-stack software development.
 
