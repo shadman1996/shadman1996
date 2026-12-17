@@ -17,7 +17,7 @@ I design and secure enterprise infrastructure, Identity & Access Management (IAM
 | [**openclaw-lineage**](https://github.com/shadman1996/openclaw-lineage) | Zero-Trust Ed25519 cryptographic intent-attribution gateway for AI agents | Python, Ed25519 Cryptography |
 | [**Project-4**](https://github.com/shadman1996/Project-4) | 7-agent AI Red-Team & Human-in-the-Loop security interceptor (MITRE ATLAS / STRIDE) | Python, Gemini API, Chainlit, Pydantic |
 | [**Nexera-Dev**](https://github.com/shadman1996/Nexera-Dev) | Local-first autonomous developer platform & multi-agent OS automation workspace | TypeScript, FastAPI, LangGraph |
-| [**Web-Scraper**](https://github.com/shadman1996/Web-Scraper) | SMSU Knowledge Base Playwright crawler & DOCX converter with captions | Python, Playwright, python-docx |
+| [**gsbp**](https://github.com/shadman1996/gsbp) | Global Social Business Partners static web platform hosted on GitHub Pages | HTML, CSS, JavaScript, GitHub Pages |
 | [**portfolio-website**](https://github.com/shadman1996/portfolio-website) | Live personal cybersecurity & engineering portfolio | HTML, CSS, JavaScript, GitHub Pages |
 
 ## 🛠️ Core Stack
