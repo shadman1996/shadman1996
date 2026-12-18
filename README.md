@@ -20,6 +20,7 @@ I design and secure enterprise infrastructure, Identity & Access Management (IAM
 | [**auth-log-triage**](https://github.com/shadman1996/auth-log-triage) | SQLite-backed SOC auth telemetry triage detecting brute force, sprays, MFA fatigue & impossible travel | Python, SQLite, MITRE ATT&CK |
 | [**sec-headers-inspector**](https://github.com/shadman1996/sec-headers-inspector) | Passive OWASP HTTP security header, CSP & cookie hardening auditor with A+–F grading and CI gates | Python, OWASP, AppSec, CSP |
 | [**Nexera-Dev**](https://github.com/shadman1996/Nexera-Dev) | Local-first autonomous developer platform & multi-agent OS automation workspace | TypeScript, FastAPI, LangGraph |
+| [**toolweave**](https://github.com/shadman1996/toolweave) | Offline, zero-runtime-dependency API & AI-agent tool dependency graph generator with interactive explorer | TypeScript, JSON Schema, Node.js |
 | [**gsbp**](https://github.com/shadman1996/gsbp) | Global Social Business Partners static web platform hosted on GitHub Pages | HTML, CSS, JavaScript, GitHub Pages |
 | [**portfolio-website**](https://github.com/shadman1996/portfolio-website) | Live personal cybersecurity & engineering portfolio | HTML, CSS, JavaScript, GitHub Pages |
 
