@@ -21,6 +21,7 @@ I design and secure enterprise infrastructure, Identity & Access Management (IAM
 | [**sec-headers-inspector**](https://github.com/shadman1996/sec-headers-inspector) | Passive OWASP HTTP security header, CSP & cookie hardening auditor with A+–F grading and CI gates | Python, OWASP, AppSec, CSP |
 | [**secrets-entropy-guard**](https://github.com/shadman1996/secrets-entropy-guard) | Offline secret & Shannon-entropy credential scanner with redacted SARIF/JSON/Markdown CI gates | Python, AppSec, SARIF, DevSecOps |
 | [**dns-mail-auth-audit**](https://github.com/shadman1996/dns-mail-auth-audit) | SPF (RFC 7208), DMARC & DKIM spoofing-risk auditor with A+–F grading and remediation guidance | Python, DNS Security, DMARC, SPF |
+| [**phishshield-mv3**](https://github.com/shadman1996/phishshield-mv3) | Zero-telemetry Chrome MV3 extension detecting phishing URLs, homograph domains, risky downloads & HTTP logins | JavaScript, Chrome MV3, AppSec |
 | [**Nexera-Dev**](https://github.com/shadman1996/Nexera-Dev) | Local-first autonomous developer platform & multi-agent OS automation workspace | TypeScript, FastAPI, LangGraph |
 | [**toolweave**](https://github.com/shadman1996/toolweave) | Offline, zero-runtime-dependency API & AI-agent tool dependency graph generator with interactive explorer | TypeScript, JSON Schema, Node.js |
 | [**gsbp**](https://github.com/shadman1996/gsbp) | Global Social Business Partners static web platform hosted on GitHub Pages | HTML, CSS, JavaScript, GitHub Pages |
