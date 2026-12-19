@@ -22,6 +22,11 @@ I design and secure enterprise infrastructure, Identity & Access Management (IAM
 | [**secrets-entropy-guard**](https://github.com/shadman1996/secrets-entropy-guard) | Offline secret & Shannon-entropy credential scanner with redacted SARIF/JSON/Markdown CI gates | Python, AppSec, SARIF, DevSecOps |
 | [**dns-mail-auth-audit**](https://github.com/shadman1996/dns-mail-auth-audit) | SPF (RFC 7208), DMARC & DKIM spoofing-risk auditor with A+–F grading and remediation guidance | Python, DNS Security, DMARC, SPF |
 | [**phishshield-mv3**](https://github.com/shadman1996/phishshield-mv3) | Zero-telemetry Chrome MV3 extension detecting phishing URLs, homograph domains, risky downloads & HTTP logins | JavaScript, Chrome MV3, AppSec |
+| [**container-bench-scan**](https://github.com/shadman1996/container-bench-scan) | Offline Dockerfile, docker-compose & Kubernetes YAML auditor mapped to CIS Benchmark categories with CI gates | Python, CloudSec, DevSecOps, K8s |
+| [**tls-cert-auditor**](https://github.com/shadman1996/tls-cert-auditor) | TLS/SSL protocol, cipher, expiration, SAN/hostname mismatch & chain auditor with A+–F grading | Python, TLS, AppSec, NetworkSec |
+| [**ir-timeline-synth**](https://github.com/shadman1996/ir-timeline-synth) | DFIR log timeline synthesizer merging auth, firewall, Sysmon & proxy logs with SHA-256 chain of custody | Python, DFIR, Incident Response |
+| [**sbom-vuln-gate**](https://github.com/shadman1996/sbom-vuln-gate) | CycloneDX 1.5 SBOM emitter, unpinned dependency checker, typosquatting detector & CI policy gate | Python, SBOM, Supply Chain Sec |
+| [**netflow-ioc-hunter**](https://github.com/shadman1996/netflow-ioc-hunter) | SOC threat-hunting analyzer detecting C2 beaconing, port scans, DNS entropy & IOCs (MITRE ATT&CK) | Python, SOC, NetFlow, Blue Team |
 | [**Nexera-Dev**](https://github.com/shadman1996/Nexera-Dev) | Local-first autonomous developer platform & multi-agent OS automation workspace | TypeScript, FastAPI, LangGraph |
 | [**toolweave**](https://github.com/shadman1996/toolweave) | Offline, zero-runtime-dependency API & AI-agent tool dependency graph generator with interactive explorer | TypeScript, JSON Schema, Node.js |
 | [**gsbp**](https://github.com/shadman1996/gsbp) | Global Social Business Partners static web platform hosted on GitHub Pages | HTML, CSS, JavaScript, GitHub Pages |
